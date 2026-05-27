@@ -1,0 +1,17 @@
+{
+  "name": "quicksheet-hashgen",
+  "displayName": "Hash Generator",
+  "version": "1.0.0",
+  "description": "Generate MD5, SHA1, SHA256, SHA512, and CRC32 hashes from text or file paths",
+  "author": "cemheren",
+  "repository": "https://github.com/cemheren/quicksheet-hashgen",
+  "prefix": "hash:",
+  "usage": "hash: <algorithm> <text-or-filepath>",
+  "examples": [
+    "hash: sha256 hello world",
+    "hash: md5 /path/to/file.iso",
+    "hash: crc32 quick check",
+    "hash: sha1 verify this"
+  ],
+  "protocol": "jsonl-stdio"
+}
